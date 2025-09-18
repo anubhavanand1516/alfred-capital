@@ -49,7 +49,7 @@ polygon-arb-bot/
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd polygon-arb-bot
+cd Alfred-Capital
 ```
 
 2. Navigate to the backend directory:
