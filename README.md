@@ -68,6 +68,16 @@ cargo run
 ```
 
 The server will start on `http://127.0.0.1:8000`
+<img width="1437" height="556" alt="Screenshot 2025-09-18 at 2 22 52 PM" src="https://github.com/user-attachments/assets/8a7115be-f346-468f-a5f9-15fa82c43160" />
+
+Get arbitrage opportunities as JSON `http://127.0.0.1:8000/opportunities`
+<img width="1438" height="860" alt="Screenshot 2025-09-18 at 2 23 22 PM" src="https://github.com/user-attachments/assets/9086c369-dcb4-473c-9d86-d7823b1a8148" />
+
+Get opportunities in HTML table format `http://127.0.0.1:8000/opportunities/html`
+<img width="1440" height="861" alt="Screenshot 2025-09-18 at 2 23 38 PM" src="https://github.com/user-attachments/assets/6dcb3370-6af4-400d-822c-e63f0db38553" />
+
+Interactive graph visualization `http://127.0.0.1:8000/opportunities/graph`
+<img width="1439" height="853" alt="Screenshot 2025-09-18 at 2 23 48 PM" src="https://github.com/user-attachments/assets/23c8162f-c83a-45fa-85e5-df204903f3d7" />
 
 ## 📊 API Endpoints
 
@@ -146,7 +156,11 @@ curl http://127.0.0.1:8000/opportunities
 
 # Get HTML table
 curl http://127.0.0.1:8000/opportunities/html
+
+# Get HTML table
+curl http://127.0.0.1:8000/opportunities/graph
 ```
+
 
 ## 🔮 Future Enhancements
 
